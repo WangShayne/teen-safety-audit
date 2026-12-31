@@ -1,0 +1,11 @@
+{
+  "snapchat.private_account": true,
+  "snapchat.location_off": false,
+  "snapchat.stranger_dm_off": true,
+  "snapchat.daily_limit": false,
+  "snapchat.block_report_known": true,
+  "tiktok.private_account": true,
+  "tiktok.content_filter": false,
+  "tiktok.password_2fa": true,
+  "bogus.key": true
+}
